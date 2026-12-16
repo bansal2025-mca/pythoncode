@@ -1,1 +1,1 @@
-print("Wassup Buddy!! version9")
+print("Wassup Buddy!! v9")
